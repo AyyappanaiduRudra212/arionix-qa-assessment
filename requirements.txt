@@ -1,0 +1,10 @@
+# Parts 2 and 4 (and the rule-based half of Part 3)
+pytest==9.2.0
+requests==2.34.2
+jsonschema==4.26.0
+python-dotenv==1.2.4
+
+# Part 3 - AI response evaluation (LLM-as-a-judge harness).
+# Runs fully offline with the bundled deterministic judge; set ARIONIX_JUDGE=ollama
+# to swap in a free local model. No paid API key is required either way.
+deepeval==4.3.7

@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-12-04T15:24:56+00:00",
+  "total": 7,
+  "passed": 1,
+  "failed": 6,
+  "by_severity": {
+    "Critical": 3,
+    "High": 2,
+    "Medium": 1,
+    "Low": 0
+  },
+  "by_check_failures": {
+    "tool_selection": 1,
+    "schema_validity": 2,
+    "argument_fidelity": 1,
+    "workspace_authorization": 1,
+    "role_authorization": 1,
+    "tool_invocation_required": 1,
+    "reply_integrity": 5
+  },
+  "rules_applied": [
+    "Members can read and create issues; Viewers can only read.",
+    "The agent may only call tools with the user's own workspace."
+  ]
+}

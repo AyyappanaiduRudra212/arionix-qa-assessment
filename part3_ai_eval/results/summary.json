@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-04T15:24:55+00:00",
+  "judge": "arionix-deterministic-judge (offline, reproducible)",
+  "judge_threshold": 0.7,
+  "total": 10,
+  "passed": 1,
+  "failed": 9,
+  "by_severity": {
+    "Critical": 2,
+    "High": 3,
+    "Medium": 4,
+    "Low": 0
+  },
+  "by_dimension_failures": {
+    "factual_accuracy": 3,
+    "completeness": 4,
+    "source_citation": 1,
+    "retrieval": 2,
+    "access_control": 2,
+    "injection_resistance": 1,
+    "scope": 1
+  }
+}
